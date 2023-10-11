@@ -1,5 +1,8 @@
 Welcome to the P1TRE wiki!
 
+Hope this helps.
+
+
 ## Footer v13.37
 
 > This is the ***Official*** P1TRE🤡 repository `3+✅🔒` ***(TCI/SI/BS)*** 
